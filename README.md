@@ -4,10 +4,12 @@ CS student at UC Santa Barbara, expected to graduate by June 2028. I like proble
 
 ## What I'm building
 
-**[Lion](https://github.com/GianAlingog/lion)**: A modern Tetris engine and bot in Rust.
+**[Lion](https://github.com/GianAlingog/lion)**:  A modern Tetris engine and bot in Rust.
 Zero-dependency engine (bitboards, SRS with kick tables, spin detection), BFS move
 generation, and a beam search over the Dellacherie feature set. Median 102 pieces per
-40-line sprint, against a theoretical optimum of 100. Versus mode in progress.
+40-line sprint, against a theoretical optimum of 100. In 1v1 versus with garbage, an
+attack-aware beam beats a survival-only beam 67% of the time over 200 seeded games
+(95% CI 60 to 73%), winning on T-spins despite clearing fewer Tetrises.
 
 **Feli** *(private)*: Internal task management for the UCSB CS department, live with
 26 faculty and staff. I build and maintain it as a research assistant under
